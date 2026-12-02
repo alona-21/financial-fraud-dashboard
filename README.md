@@ -5,10 +5,10 @@ An end-to-end analytics project that turns raw CSV files into PostgreSQL views a
 ## Dashboard preview
 
 ### Page 1: Overview
-![Overview page](dashboard/Customer_Profile.PNG)
+![Overview page](dashboard/Overview.jpg)
 
 ### Page 2: Customer Profile
-![Customer profile page](dashboard/Overview.PNG)
+![Customer profile page](dashboard/Customer_Profile.jpg)
 
 ## Business questions
 
